@@ -98,6 +98,7 @@ test_ideogram.py
 *.txt
 *.png
 *.jpg
+*.jpeg
 *.mp4
 *.gguf
 temp

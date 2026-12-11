@@ -105,7 +105,7 @@ WeeLLM dynamically streams text encoder and transformer layers to the GPU for ma
 
 ## Video Generation Models
 
-- MiniMax-H3 (FL2VA)
+- MiniMax-H3 (FL2VA + Ref2VA)
 - LTX 2.5 (Text To Video + Image To Video)
 - Wan2.2-TI2V-5B (Text To Video + Image To Video)
 - Wan2.2-Animate-2-14B

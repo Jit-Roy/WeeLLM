@@ -299,8 +299,11 @@ class AutoencoderKLMiniMaxH3Streamer(BaseVAEStreamer):
         import gc
         from weellm.models.transformers.base_transformer_streamer import BaseTransformerStreamer
         for obj in gc.get_objects():
-            if isinstance(obj, BaseTransformerStreamer):
-                obj.release_cached_blocks()
+            try:
+                if isinstance(obj, BaseTransformerStreamer):
+                    obj.release_cached_blocks()
+            except Exception:
+                pass
         clean_memory(self.device)
         if torch.cuda.is_available():
             torch.backends.cudnn.benchmark = True
